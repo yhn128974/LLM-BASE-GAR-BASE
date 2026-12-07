@@ -1,0 +1,10 @@
+{
+  "python.languageServer": "None",
+  "python.defaultInterpreterPath": "C:\\Users\\YuEth\\anaconda3\\envs\\dl_project\\python.exe",
+  "python.condaPath": "C:\\Users\\YuEth\\anaconda3\\Scripts\\conda.exe",
+  "python.terminal.activateEnvironment": true,
+  "python-envs.defaultEnvManager": "ms-python.python:conda",
+  "python-envs.defaultPackageManager": "ms-python.python:conda",
+  "python.terminal.useEnvFile": true,
+  "python.envFile": "${workspaceFolder}/.env"
+}

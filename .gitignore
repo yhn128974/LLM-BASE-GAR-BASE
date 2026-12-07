@@ -1,0 +1,7 @@
+参考资料/
+.env
+.env.*
+!.env.example
+model/
+__pycache__/
+*.py[cod]
