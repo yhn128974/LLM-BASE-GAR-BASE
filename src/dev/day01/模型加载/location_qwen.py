@@ -4,7 +4,12 @@ from modelscope import AutoModelForCausalLM, AutoTokenizer
 from transformers import BitsAndBytesConfig
 
 
-model_name = str(Path(__file__).resolve().parents[3] / "model" / "Qwen2.5-3B-Instruct")
+model_dir = next(
+    p / "model" / "Qwen2.5-3B-Instruct"
+    for p in Path(__file__).resolve().parents
+    if (p / "model" / "Qwen2.5-3B-Instruct" / "config.json").exists()
+)
+model_name = str(model_dir)
 
 quantization_config = BitsAndBytesConfig(
     load_in_4bit=True,
